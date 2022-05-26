@@ -14,7 +14,7 @@
 .mtj.tmp/
 
 # Package Files #
-*.jar
+#*.jar
 *.war
 *.nar
 *.ear
@@ -29,3 +29,5 @@ hs_err_pid*
 
 *.iml
 target/
+config.bat
+node_modules
